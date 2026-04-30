@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where npx *)",
+      "Bash(where node *)",
+      "Bash(where python *)",
+      "PowerShell(Get-Command npx, node, python, python3 -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command npx -ErrorAction SilentlyContinue | Select-Object Source; Get-Command node -ErrorAction SilentlyContinue | Select-Object Source; $env:PATH -split ';' | Where-Object { $_ -match 'node|npm|python' })",
+      "WebFetch(domain:www.surgicalscience.com)",
+      "WebFetch(domain:surgicalscience.com)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}

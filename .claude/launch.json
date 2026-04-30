@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "timezone-widget-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["timezone-widget/preview-server.js"],
+      "port": 3333
+    }
+  ]
+}
